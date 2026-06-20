@@ -1,0 +1,11 @@
+/target/
+/tool/target/
+/output/*
+!/output/.gitkeep
+!/output/*/
+/output/*/*
+!/output/*/.gitkeep
+*.mp3
+*.mp4
+*.wav
+/tmp/
